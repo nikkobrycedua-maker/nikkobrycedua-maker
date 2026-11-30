@@ -15,7 +15,7 @@ I am passionate about learning new technologies, improving my programming skills
 
 New Era University
 
-2026 – Present
+2025 – Present
 
 ## 🏆 Certifications
 
